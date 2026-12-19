@@ -11,4 +11,4 @@ Sou Ivan Ricardo Gonçalves Ferreira, estudante de Ciência da Computação na E
 
 No **StockTech Inova**, ajudei a vincular as saídas de estoque aos veículos que receberam cada item. Assim, a equipe pode consultar o histórico de consumo e planejar reposições.
 
-No [meu portfólio](https://ivan-progr.github.io/portfolio/#projetos), também apresento o **Finora**, para organização financeira, e os sites **Nhac by Miranda** e **Sr. Moustache**.
+No [meu portfólio](https://ivan-progr.github.io/portfolio/), também apresento o **Finora**, para organização financeira, e os sites **Nhac by Miranda** e **Sr. Moustache**.
